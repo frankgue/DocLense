@@ -1,6 +1,6 @@
 name: doclense
 description: An Indian made Open source PDF creator Android app
-publish_to: "none"
+# publish_to: "none"
 
 version: 1.0.1+2
 
@@ -24,7 +24,8 @@ dependencies:
   hive_flutter: ^1.1.0
   image_cropper: ^3.0.1
   image_picker: ^0.8.6
-  intl: ^0.17.0
+  intl:
+  # intl: ^0.17.0
   introduction_screen: ^3.1.1
   open_file: ^3.2.1
   package_info_plus: ^1.4.2
